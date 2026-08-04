@@ -52,7 +52,7 @@ Neste projeto foram praticados:
 
 ## 📄 Licença
 
-Este projeto é de uso livre para estudos.
+Este projeto está licenciado sob a licença MIT — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
